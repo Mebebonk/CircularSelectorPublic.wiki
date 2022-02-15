@@ -1,5 +1,5 @@
 ### Selected
-This will control over wich segment has to be highlighted. Note that Clockwise will reorient order backwards. 0 - none.
+This will control over wich segment has to be highlighted. Note that [Clockwise](https://github.com/Mebebonk/CircularSelectorPublic/wiki/Selection/_edit#clockwise) will reorient order backwards. 0 - none.
 ### SegmentCount
 Sets maximum number of segments, default minimum 2, maximum 20, can be changed in the material itself.
 ### SelectReverse
