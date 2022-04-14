@@ -53,3 +53,39 @@ Portion of respective original image part used.
 ***
 ### 3x3##EdgeLength
 Portion of image occupied by ##.
+
+# Dynamic Inject
+Dynamic inject is additional image which can dynamicly rotate "along" selector (i.e speedometer arrow).
+***
+### InjectDynamicImage
+Use additional image as injected overlay. Dynamic image has ability to rotate according _[[Arc|Shape#Arc]]_ or exact angle.
+***
+### DynamicInjector
+Image used for dynamic inject.
+***
+### DynamicInjectorScale
+Scale of dynamic injector image.
+***
+### InjectorAngleType
+Do we align to arc angle or set exact angle.
+***
+### InjectorAngle
+Exact angle in degrees.
+***
+### InjectorArc
+Point injector towards exact point on _[[Arc|Shape#Arc]]_.
+***
+### AccountForSplits
+Use it if you don't want injector to leave from _[[Arc|Shape#Arc]]_.
+
+# Static Inject
+Additional static image added to selector. Has lower prior then [_Dynamic Inject_](#Dynamic-Inject).
+***
+### InjectStaticImage
+Use additional image as injected overlay.
+***
+### StaticInjector
+Image used for static inject.
+***
+### StaticInjectorScale
+Scale of static injector image.
