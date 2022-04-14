@@ -19,10 +19,10 @@ Color blend value.
 ### HighlightAlphaMix
 Alpha blend value.
 ***
-### PressedImageType
+### PressImageType
 Switch between using separate texture for press or modifying [_UnhighlightImage_](#UnhighlightImage).
 ***
-### PressedImage
+### PressImage
 Image of pressed segments.
 ***
 ### PressColorMix
