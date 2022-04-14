@@ -1,6 +1,8 @@
-### Border color
-Color of border line. wow.
-### Highlight color
-Highlight color. Become unhighlight color on [SelectReverse](https://github.com/Mebebonk/CircularSelectorPublic/wiki/Selection/_edit#clockwise).
-### Unhighlight color
-Unhighlight color. Become highlight color on [SelectReverse](https://github.com/Mebebonk/CircularSelectorPublic/wiki/Selection/_edit#clockwise).
+### UnhighlightColor
+Unhighlighted color.
+***
+### HighlightColor
+Highlighted color. Used to mix w/ _[[Unhighlight|Image#UnhighlightImage]]_ in _[[HighlightImageType|Image#HighlightImageType]]_ turned off.
+***
+### PressColor
+Pressed color. Used to mix w/ _[[Unhighlight|Image#UnhighlightImage]]_ in _[[PressImageType|Image#PressImageType]]_ turned off.
