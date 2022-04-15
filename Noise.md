@@ -22,7 +22,7 @@ Does noise affect border or not.
 ### NoiseTurbulence
 How multiple frequencies are getting combined.
 ***
-### Dynamic Noise
+### DynamicNoise
 Speeeed?
 ***
 ### SeparateSpeed
