@@ -14,4 +14,4 @@ Recomended workflow:
 
 Note: According to official UE docs StaticSwitchParameters are "use with care" type of deal. I could not broke it without particular desire. Each switch tweaked will cause shader recompile, don't worry this won't affect runtime performance.
 
-If you have suggestions or bugs you can create an issue here or contact me via mail wirex2000@gmail.com
+If you have suggestions or bug reports you can create an issue here or contact me via mail wirex2000@gmail.com
