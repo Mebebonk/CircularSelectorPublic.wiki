@@ -55,5 +55,5 @@ Describes upper limit of noise.
 ### NoiseClampMin
 Describes lower limit of noise.
 ***
-### NoiseMaxOutput/NoiseMaxOutput
+### NoiseMaxOutput/NoiseMinOutput
 Basicly another layer of freedom to control.
